@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/exemplar-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[97367,["$3"],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$3"],"$e"]
+10:"MetadataBoundary"
+11:I[97367,["$3"],"$10"]
+12:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"data-tone":"dark","data-section":"","className":"relative  pb-20 pt-36 md:pb-28 md:pt-44 lg:pb-32","children":["$","div",null,{"className":"shell grid grid-cols-1 items-end gap-12 lg:grid-cols-12 lg:gap-6","children":[["$","div",null,{"className":"lg:col-span-10","children":[["$","p",null,{"className":"t-mono to text-fg ","data-anim":"type-now","style":{"--to-n":5,"--to-dur":"90ms"},"children":["$","span",null,{"className":"to-t","children":"LEGAL"}]}],["$","h1",null,{"className":"t-display-xl mt-8","data-anim":"lines-now","children":[["$","span","0",{"children":[["$","span","0",{"children":[["$","span",null,{"className":"rl-w","children":["$","span",null,{"style":{"--d":"0ms"},"children":"Imprint"}]}],""]}]]}]]}],"$undefined","$undefined"]}],"$undefined"]}]}],["$","section",null,{"data-tone":"light","data-section":"","className":"relative section-pad ","children":["$","div",null,{"className":"shell grid grid-cols-1 lg:grid-cols-12 lg:gap-6","children":["$","div",null,{"className":"t-body lg:col-span-8 lg:col-start-3","children":["$","p",null,{"className":"border-t border-rule pt-8","children":["Exemplar is being incorporated. Responsible for this website: ","CONFIRM",", Istanbul, Türkiye. Contact: ","CONFIRM","."]}]}]}]}]],[["$","script","script-0",{"src":"/exemplar-preview/_next/static/chunks/11skmk8ji33zt.js","async":true}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$8"}}]]
+1:[["children",{"s":"imprint","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0A0A0A"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Imprint · Exemplar"}],["$","meta","1",{"name":"description","content":"Who is responsible for this website."}],["$","meta","2",{"name":"application-name","content":"Exemplar"}],["$","link","3",{"rel":"manifest","href":"/exemplar-preview/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","link","5",{"rel":"canonical","href":"https://gog5252.github.io/exemplar-preview/imprint"}],["$","meta","6",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","7",{"property":"og:title","content":"Imprint"}],["$","meta","8",{"property":"og:description","content":"Who is responsible for this website."}],["$","meta","9",{"property":"og:url","content":"https://gog5252.github.io/exemplar-preview/imprint"}],["$","meta","10",{"property":"og:site_name","content":"Exemplar"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Imprint"}],["$","meta","15",{"name":"twitter:description","content":"Who is responsible for this website."}],["$","link","16",{"rel":"icon","href":"/exemplar-preview/favicon.ico?favicon.3kw5dx-4sxz3x.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","17",{"rel":"icon","href":"/exemplar-preview/icon.svg?icon.181758nmcssq8.svg","sizes":"any","type":"image/svg+xml"}],["$","link","18",{"rel":"apple-touch-icon","href":"/exemplar-preview/apple-icon.png?apple-icon.24k70au2om935.png","sizes":"180x180","type":"image/png"}],["$","$L12","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$8"}},"a":"$@14","u":"$@15","b":"IyVHVtCbl3Vo3X7mHezNK"}
+c:null
+15:true
+8:300
+8:C
+14:0
+6:"$undefined"
+13:"$undefined"
+d:"$undefined"
