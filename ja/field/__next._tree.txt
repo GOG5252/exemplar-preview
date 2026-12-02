@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"field","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ja","s":["audit","company","exemplar-sheet-format.csv","field","glossary","how-we-check","imprint","indexnow-key.txt","llms-full.txt","llms.txt","privacy","services","spec.json"]},"h":65584,"c":"$Q2"}]]
-0:{"b":"3wUgkfsL1gGgXO-ylUozW","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"s4JP9vjE5JlYdnIioClCk","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
