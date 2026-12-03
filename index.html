@@ -4,16 +4,19 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moved to the Zenth preview</title>
-<link rel="canonical" href="https://gog5252.github.io/zenth-preview/">
-<meta http-equiv="refresh" content="0; url=https://gog5252.github.io/zenth-preview/">
+<title>Zenth is live at zenthlabs.io</title>
+<link rel="canonical" href="https://zenthlabs.io/">
+<meta http-equiv="refresh" content="0; url=https://zenthlabs.io/">
 <script>
-  // Keep the page path: /exemplar-preview/de/audit -> /zenth-preview/de/audit
-  var p = location.pathname.replace(/^\/exemplar-preview/, "") + location.search + location.hash;
-  location.replace("https://gog5252.github.io/zenth-preview" + (p === "/" ? "/" : p));
+  // Keep the page path: /exemplar-preview/de/audit -> https://zenthlabs.io/de/audit
+  var pre = "/exemplar-preview";
+  var p = location.pathname;
+  if (p.indexOf(pre) === 0) p = p.slice(pre.length);
+  if (p.charAt(0) !== "/") p = "/" + p;
+  location.replace("https://zenthlabs.io" + p + location.search + location.hash);
 </script>
 </head>
 <body style="background:#0A0A0B;color:#fff;font-family:system-ui,sans-serif;padding:24px">
-<p>The preview moved to <a style="color:#fff" href="https://gog5252.github.io/zenth-preview/">gog5252.github.io/zenth-preview</a>.</p>
+<p>Zenth is live at <a style="color:#fff" href="https://zenthlabs.io/">zenthlabs.io</a>.</p>
 </body>
 </html>
